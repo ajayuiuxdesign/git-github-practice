@@ -1,1 +1,1 @@
-Version from conflict-test branch
+Version from main branch
